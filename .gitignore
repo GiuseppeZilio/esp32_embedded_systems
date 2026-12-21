@@ -1,0 +1,21 @@
+# ESP-IDF build files
+build/
+
+# ESP-IDF configuration backups
+sdkconfig.old
+
+# VS Code local settings
+.vscode/
+
+# ESP-IDF managed components
+managed_components/
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Language server settings
+.clangd
